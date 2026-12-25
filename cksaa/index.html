@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CK SAA Engineering — отделочные бригады в Астане</title>
-<meta name="description" content="Штукатурка, стяжка, шпаклёвка, покраска и плитка на объектах в Астане. Подбираем бригаду под объём, принимаем работу по метрам. Заявка в WhatsApp.">
+<title>CK SAA Engineering — ремонт под ключ и отделка в Астане</title>
+<meta name="description" content="Ремонт квартир под ключ в Астане — от 50 000 ₸ за м²: дизайн-проект, отделка, электрика, сантехника, двери. Для компаний — отделочные бригады под объём. Заявка в WhatsApp.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="CK SAA Engineering — отделочные бригады в Астане">
-<meta property="og:description" content="Штукатурка, стяжка, покраска, плитка в Астане. Оплата за принятые метры. Заявка в WhatsApp.">
-<meta property="og:image" content="https://sagyndykovarskzzz-byte.github.io/cksaa/og.png">
+<meta property="og:title" content="CK SAA Engineering — ремонт под ключ и отделка в Астане">
+<meta property="og:description" content="Ремонт квартир под ключ — от 50 000 ₸ за м², дизайн-проект в цене. Отделочные бригады для компаний. Заявка в WhatsApp.">
+<meta property="og:image" content="https://sagyndykovarskzzz-byte.github.io/cksaa/og.png?v=2">
 <meta property="og:url" content="https://sagyndykovarskzzz-byte.github.io/cksaa/">
 <link rel="canonical" href="https://sagyndykovarskzzz-byte.github.io/cksaa/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -37,7 +37,9 @@ header .in{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
 nav{display:flex;gap:18px;margin-left:auto;flex-wrap:wrap}
 nav a{text-decoration:none;color:#C4CAD0;font-weight:500;font-size:15px;padding:10px 0}
 nav a:hover{color:#fff}
+@media(max-width:520px){nav{gap:12px;margin-left:0}nav a{font-size:14px;padding:6px 0}}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:12px;background:var(--las);color:#0B1A11;font:700 16px Inter,sans-serif;border:0;text-decoration:none;cursor:pointer}
+.btn{text-align:center;line-height:1.2}
 .btn:hover{background:#25BF6D}
 .btn.ghost{background:transparent;color:#fff;border:2px solid #5A646E}
 :focus-visible{outline:3px solid var(--las);outline-offset:2px}
@@ -72,6 +74,14 @@ fieldset label{display:flex;align-items:center;gap:8px;font-weight:500;min-heigh
 fieldset input{min-height:auto;width:20px;height:20px;accent-color:var(--las2)}
 .full{grid-column:1/-1}
 .out{grid-column:1/-1;background:var(--soft);border-radius:12px;padding:14px 16px;white-space:pre-wrap;font-size:15px;color:var(--mute)}
+.price{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start;margin-top:24px}
+@media(max-width:820px){.price{grid-template-columns:minmax(0,1fr)}}
+.price .k2{color:var(--las2);font-weight:700;margin-bottom:6px}
+.price .big{font-size:clamp(32px,4.6vw,50px);font-weight:900;letter-spacing:-.5px;line-height:1.08;margin-bottom:14px}
+.price .big span{display:block;font-size:18px;font-weight:600;letter-spacing:0;color:var(--mute);margin-top:6px}
+.calc{background:var(--soft);border-radius:16px;padding:22px;display:grid;gap:14px}
+.calc-out{font-size:20px;font-weight:700;line-height:1.3}
+.calc-out small{display:block;font-size:14px;font-weight:500;color:var(--mute);margin-top:6px}
 footer{background:var(--deep);color:#AEB5BC;font-size:14px;padding:28px max(5vw,16px)}
 footer .in{display:grid;gap:10px}
 footer b{color:#fff}
@@ -80,19 +90,19 @@ footer b{color:#fff}
 <body>
 <header><div class="in">
   <a class="brand" href="#top"><svg width="38" height="38" viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="116" fill="#1D2329"/><rect x="104" y="318" width="304" height="72" rx="10" fill="#5A646E"/><rect x="104" y="234" width="248" height="72" rx="10" fill="#8B939B"/><rect x="104" y="150" width="192" height="72" rx="10" fill="#EEEAE3"/><path d="M104 118H420M376 96V420" stroke="#2BD67B" stroke-width="14" stroke-linecap="round"/><circle cx="376" cy="118" r="24" fill="#2BD67B"/></svg><span>CK SAA Engineering<small>часть SAA Group</small></span></a>
-  <nav><a href="#raboty">Работы</a><a href="#etapy">Как работаем</a><a href="#brigady">Бригадам</a><a href="#zayavka">Заявка</a></nav>
+  <nav><a href="#ceny">Цены</a><a href="#raboty">Что входит</a><a href="#kompanii">Компаниям</a><a href="#zayavka">Заявка</a></nav>
 </div></header>
 
 <section class="hero band" id="top"><div class="in">
   <div>
-    <p class="k">Отделочные работы · Астана</p>
-    <h1>Отделочные бригады под ваш объём</h1>
-    <p class="lead">Штукатурка, стяжка, шпаклёвка, покраска и плитка — на жилых комплексах, в коммерческих помещениях и квартирах Астаны. Подбираем бригаду под объём и сроки, проверяем её до выхода на объект и принимаем работу по метрам.</p>
+    <p class="k">Ремонт и отделка · Астана</p>
+    <h1>Ремонт квартир под&nbsp;ключ</h1>
+    <p class="lead">Дизайн-проект, черновая и чистовая отделка, электрика, сантехника и двери. Одна цена за м² — за всю работу. Для компаний — отделочные бригады под ваш объём.</p>
     <div class="row">
-      <a class="btn wa" data-t="client" href="#zayavka">Обсудить объект в WhatsApp</a>
-      <a class="btn ghost" href="#etapy">Как мы работаем</a>
+      <a class="btn" href="#ceny">Рассчитать цену</a>
+      <a class="btn ghost wa" data-t="flat" href="#zayavka">Написать в WhatsApp</a>
     </div>
-    <div class="chips"><span>Оплата за принятые метры</span><span>Пробная захватка</span><span>Фото и видео с объекта</span></div>
+    <div class="chips"><span>От 50 000 ₸ за м²</span><span>Дизайн-проект в цене</span><span>Фото и видео с объекта</span><span>Бригады для компаний</span></div>
   </div>
   <svg viewBox="0 0 640 520" role="img" aria-label="Жилой дом в разрезе: на открытом этаже слои стяжки и штукатурки и зелёная линия лазерного уровня">
     <rect x="70" y="40" width="500" height="460" rx="6" fill="#2A3138"/>
@@ -119,16 +129,32 @@ footer b{color:#fff}
   </svg>
 </div></section>
 
-<section class="band" id="raboty"><div class="in">
-  <h2>Какие работы берём</h2>
-  <p class="lead">Только отделочные работы: на них не нужна лицензия.</p>
+<section class="band" id="ceny"><div class="in">
+  <h2>Цены</h2>
+  <div class="price">
+    <div>
+      <p class="k2">Ремонт квартиры под ключ</p>
+      <p class="big">от 50 000 ₸<span>за м² площади квартиры</span></p>
+      <p class="lead">В цену входят дизайн-проект, черновая и чистовая отделка, электрика, сантехника и установка дверей. Точную цену называем после замера: она зависит от проекта.</p>
+      <p class="note">Цена — за работу. Материалы оплачиваете вы: покупаете сами или бригада закупает их на ваши деньги, по чекам.</p>
+    </div>
+    <div class="calc">
+      <label>Площадь квартиры, м²<input id="calc-area" inputmode="numeric" autocomplete="off" placeholder="Например, 60"></label>
+      <p class="calc-out" id="calc-out" aria-live="polite">Введите площадь — покажем примерную цену.</p>
+      <a class="btn" id="calc-wa" href="#zayavka">Точная цена в WhatsApp</a>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="raboty" style="padding-top:0"><div class="in">
+  <h2>Что входит в ремонт под&nbsp;ключ</h2>
+  <p class="lead">От черновых работ до чистовой отделки.</p>
   <div class="grid" id="works"></div>
-  <p class="note">Кладку перегородок, окна и двери, кровлю, электрику, сантехнику и отопление не берём: на эти работы нужна лицензия.</p>
 </div></section>
 
 <section class="band dark"><div class="in">
   <h2>Почему с нами спокойно</h2>
-  <p class="lead">Вы платите за результат, который видно и можно измерить.</p>
+  <p class="lead">Вы видите, что сделано, на каждом этапе.</p>
   <div class="grid" id="trust"></div>
 </div></section>
 
@@ -137,7 +163,14 @@ footer b{color:#fff}
   <ol class="steps" id="steps"></ol>
 </div></section>
 
-<section class="band dark" id="brigady"><div class="in" style="display:grid;gap:18px;max-width:900px;margin:0 auto 0 0">
+<section class="band dark" id="kompanii"><div class="in">
+  <h2>Компаниям и застройщикам</h2>
+  <p class="lead">Отделочные бригады под ваш объём: штукатурка, стяжка, шпаклёвка, покраска и плитка — на жилых комплексах и в коммерческих помещениях. Цену за м² работы называем после осмотра объекта.</p>
+  <div class="grid" id="b2b"></div>
+  <div class="row" style="margin-top:24px"><a class="btn wa" data-t="client" href="#zayavka">Обсудить объект в WhatsApp</a></div>
+</div></section>
+
+<section class="band" id="brigady"><div class="in" style="display:grid;gap:18px;max-width:900px;margin:0 auto 0 0">
   <h2>Вы бригада отделочников?</h2>
   <p class="lead">Напишите, сколько вас и какие работы делаете.</p>
   <p class="lead">Перед выходом на объект попросим документы на работу для каждого, ИП или ТОО и фото прошлых объектов.</p>
@@ -145,23 +178,23 @@ footer b{color:#fff}
 </div></section>
 
 <section class="band" id="zayavka"><div class="in">
-  <h2>Заявка на объект</h2>
-  <p class="lead">Опишите объект, и сообщение откроется в WhatsApp уже заполненным.</p>
+  <h2>Заявка</h2>
+  <p class="lead">Опишите квартиру или объект, и сообщение откроется в WhatsApp уже заполненным.</p>
   <form id="f">
-    <label>Объект<input id="obj" autocomplete="off" placeholder="ЖК, коммерческое помещение или квартира"></label>
+    <label>Объект<input id="obj" autocomplete="off" placeholder="Квартира, ЖК или помещение"></label>
     <label>Район или адрес<input id="city" autocomplete="off" placeholder="Например, Есильский район"></label>
     <fieldset id="kinds"><legend>Какие работы</legend></fieldset>
-    <label>Объём, м²<input id="area" inputmode="numeric" placeholder="Сколько примерно"></label>
+    <label>Площадь или объём, м²<input id="area" inputmode="numeric" placeholder="Сколько примерно"></label>
     <label>Когда начать<input id="when" placeholder="Например, с 10 января"></label>
-    <label>Ваше имя и компания<input id="who" autocomplete="organization"></label>
-    <label class="full">Комментарий<textarea id="msg" placeholder="Материал ваш или бригады, условия оплаты, что важно"></textarea></label>
+    <label>Ваше имя (и компания, если есть)<input id="who" autocomplete="name"></label>
+    <label class="full">Комментарий<textarea id="msg" placeholder="Есть ли дизайн-проект, сроки, что важно"></textarea></label>
     <div class="row full"><button class="btn wa" type="submit">Отправить в WhatsApp</button></div>
     <div class="out" id="out" aria-live="polite"></div>
   </form>
 </div></section>
 
 <footer><div class="in">
-  <span><b>CK SAA Engineering</b> — часть SAA Group. Отделочные работы на объектах в Астане.</span>
+  <span><b>CK SAA Engineering</b> — часть SAA Group. Ремонт квартир под ключ и отделка объектов в Астане.</span>
   <span><a href="https://www.instagram.com/ck_saa_engineering/">Instagram</a> · <a href="https://www.threads.com/@ck_saa_engineering">Threads</a> · WhatsApp <a href="https://wa.me/77066693227">+7 706 669 32 27</a></span>
   <span>Другие направления SAA Group: <a href="https://sagyndykovarskzzz-byte.github.io/toomarket/">TOO Market</a> · <a href="https://sagyndykovarskzzz-byte.github.io/visatourgroup/">Visa Tour Group</a></span>
 </div></footer>
@@ -171,44 +204,74 @@ footer b{color:#fff}
   // WhatsApp №2 «SAA · Стройка и грузы»: общий с SAA Trans, цементом и StroyTech.
   const WA = "77066693227";
   const TXT = {
+    flat: "Здравствуйте! Хочу узнать про ремонт квартиры под ключ (CK SAA).",
     client: "Здравствуйте! Хочу обсудить отделку на нашем объекте (CK SAA).",
     crew: "Здравствуйте! Мы бригада отделочников, хотим работать с CK SAA."
   };
+  // Что входит в ремонт под ключ (Арыс, 2026-12-25: «и дверь и сантехника и электрика и дизайн»; лицензия на СМР — «1», есть).
   const works = [
-    ["Штукатурка","По маякам и без, стены и откосы. Плоскость проверяем правилом и уровнем.","#B9B2A6"],
-    ["Стяжка","Обычная и полусухая. Горизонт по лазеру, перед приёмкой меряем перепады.","#5A646E"],
-    ["Шпаклёвка, левкас","Под покраску и под обои, в один или два слоя.","#D9D3C8"],
-    ["Покраска","Стены и потолки, эмульсия в нужное число слоёв.","#8B939B"],
-    ["Плитка","Санузлы, полы, места общего пользования.","#2BD67B"]
+    ["Дизайн-проект","Планировка и отделка — до начала ремонта. Входит в цену.","#2BD67B"],
+    ["Черновые работы","Штукатурка по маякам, стяжка, выравнивание стен и пола.","#5A646E"],
+    ["Электрика","Разводка, розетки, выключатели, свет.","#8B939B"],
+    ["Сантехника","Трубы, санузлы, установка сантехники.","#B9B2A6"],
+    ["Чистовая отделка","Шпаклёвка, покраска, обои, плитка, полы.","#D9D3C8"],
+    ["Двери","Установка межкомнатных дверей.","#1F9E5B"]
   ];
   const trust = [
-    ["Оплата за принятые метры","Считаем только то, что принято по факту. Метры замеряем вместе."],
-    ["Проверяем бригаду до выхода","Документы на работу у каждого, состав, ИП или ТОО, фото прошлых объектов."],
-    ["Пробная захватка","Сначала небольшой участок. Нравится качество — бригада заходит на весь объём."],
-    ["Фото и видео с объекта","Показываем, что сделано и сколько метров, по этапам."],
-    ["Один контакт","Все вопросы по бригадам — через одного человека."]
+    ["Дизайн-проект в цене","Не нужно искать и оплачивать дизайнера отдельно."],
+    ["Цена до начала работ","Называем её после замера — за м², за всю работу."],
+    ["Опытные бригады","Давно делают ремонт под ключ. Документы на работу проверяем у каждого."],
+    ["Фото и видео с объекта","Показываем, что сделано, по этапам — даже если вы не на месте."],
+    ["Один контакт","Все вопросы — через одного человека, от замера до приёмки."]
   ];
   const steps = [
-    ["Заявка","Объект, район, какие работы, объём в м² и когда начать."],
-    ["Расчёт","Уточняем условия, сроки и цену за метр, при необходимости смотрим объект."],
-    ["Подбор бригады","Под ваш объём и сроки, с проверкой документов и прошлых объектов."],
-    ["Пробная захватка","Бригада делает небольшой участок, вы принимаете качество."],
-    ["Работа и приёмка","Принимаете по метрам и по акту. Замечания исправляют до оплаты."],
-    ["Фото и видео","Что сделано и сколько метров — по этапам."]
+    ["Заявка","Площадь, район, что нужно сделать и когда начать."],
+    ["Замер","Смотрим квартиру и называем точную цену за м²."],
+    ["Дизайн-проект","Планировка и отделка под ваш вкус и бюджет."],
+    ["Ремонт","Черновые работы, электрика и сантехника, чистовая отделка, двери. Материалы — на ваши деньги, по чекам."],
+    ["Фото и видео","Что сделано — по этапам."],
+    ["Приёмка","Принимаете работу по этапам. Замечания бригада исправляет."]
   ];
+  // Для компаний — прежнее предложение: отделочные бригады под объём.
+  const b2b = [
+    ["Оплата за принятые метры","Считаем только то, что принято по факту. Метры замеряем вместе."],
+    ["Пробная захватка","Сначала небольшой участок. Нравится качество — бригада заходит на весь объём."],
+    ["Проверяем бригаду до выхода","Документы на работу у каждого, состав, ИП или ТОО, фото прошлых объектов."],
+    ["Фото и видео с объекта","Что сделано и сколько метров — по этапам."]
+  ];
+  const kinds = ["Ремонт квартиры под ключ","Штукатурка","Стяжка","Шпаклёвка, левкас","Покраска","Плитка"];
   const $ = s => document.querySelector(s);
   $("#works").innerHTML = works.map(([t,d,c]) => `<div class="card"><span class="sw" style="background:${c}"></span><h3>${t}</h3><p>${d}</p></div>`).join("");
   $("#trust").innerHTML = trust.map(([t,d]) => `<div class="card"><h3>${t}</h3><p>${d}</p></div>`).join("");
   $("#steps").innerHTML = steps.map(([t,d],i) => `<li><b>${i+1}</b><div><h3>${t}</h3><p>${d}</p></div></li>`).join("");
-  $("#kinds").insertAdjacentHTML("beforeend", works.map(([t],i) => `<label><input type="checkbox" id="k${i}" value="${t}"> ${t}</label>`).join(""));
+  $("#b2b").innerHTML = b2b.map(([t,d]) => `<div class="card"><h3>${t}</h3><p>${d}</p></div>`).join("");
+  $("#kinds").insertAdjacentHTML("beforeend", kinds.map((t,i) => `<label><input type="checkbox" id="k${i}" value="${t}"> ${t}</label>`).join(""));
 
   const link = t => "https://wa.me/" + WA + "?text=" + encodeURIComponent(t);
   for (const a of document.querySelectorAll("a.wa")) { a.href = link(TXT[a.dataset.t]); a.target = "_blank"; a.rel = "noopener"; }
 
+  // Калькулятор: ремонт под ключ от 50 000 ₸ за м² площади квартиры (совет Claude 2026-12-25 при схеме Арыса 55/35).
+  const FROM = 50000;
+  const fmt = n => Math.round(n).toLocaleString("ru-RU");
+  const ca = $("#calc-area"), co = $("#calc-out"), cw = $("#calc-wa");
+  cw.target = "_blank"; cw.rel = "noopener";
+  const calc = () => {
+    const m = Math.min(parseInt(ca.value.replace(/\D/g, ""), 10) || 0, 100000);
+    if (!m) {
+      co.textContent = "Введите площадь — покажем примерную цену.";
+      cw.href = link("Здравствуйте! Хочу узнать цену ремонта под ключ (CK SAA).");
+      return;
+    }
+    const from = fmt(m * FROM);
+    co.innerHTML = `От ${from} ₸ за работу<small>Ориентир для ${m} м²: от 50 000 ₸ за м². Точная цена — после замера и по проекту. Материалы — отдельно.</small>`;
+    cw.href = link(`Здравствуйте! Хочу ремонт квартиры под ключ (CK SAA).\nПлощадь: ${m} м²\nПо калькулятору на сайте: от ${from} ₸ за работу.\nХочу узнать точную цену.`);
+  };
+  ca.addEventListener("input", calc); calc();
+
   const text = () => {
     const k = [...document.querySelectorAll("#kinds input:checked")].map(i => i.value).join(", ") || "уточню";
     const v = id => document.getElementById(id).value.trim() || "—";
-    return `Здравствуйте! Заявка на отделку (CK SAA).\nОбъект: ${v("obj")}\nРайон или адрес: ${v("city")}\nРаботы: ${k}\nОбъём, м²: ${v("area")}\nКогда начать: ${v("when")}\nКто: ${v("who")}\nКомментарий: ${v("msg")}`;
+    return `Здравствуйте! Заявка (CK SAA).\nОбъект: ${v("obj")}\nРайон или адрес: ${v("city")}\nРаботы: ${k}\nОбъём, м²: ${v("area")}\nКогда начать: ${v("when")}\nКто: ${v("who")}\nКомментарий: ${v("msg")}`;
   };
   const f = $("#f"), out = $("#out");
   const show = () => { out.textContent = text(); };
