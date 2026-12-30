@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Грузоперевозки по Казахстану — SAA Trans</title>
+<meta name="description" content="Грузоперевозки по всему Казахстану: фура, Газель, догруз. Подберём машину под груз, в том числе попутную — так дешевле. Работаем по договору. Заявка в WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SAA Trans — грузоперевозки по Казахстану">
+<meta property="og:description" content="Фура, Газель или догруз. Попутная машина — дешевле. Работаем по договору. Заявка в WhatsApp.">
+<meta property="og:image" content="https://sagyndykovarskzzz-byte.github.io/saatrans/og.png?v=1">
+<meta property="og:url" content="https://sagyndykovarskzzz-byte.github.io/saatrans/">
+<link rel="canonical" href="https://sagyndykovarskzzz-byte.github.io/saatrans/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--y:#F5821F;--ink:#13233F;--g:#162A4C;--deep:#0F1B33;--pl:#EEF2F8;
+--bg:light-dark(#FFFFFF,#101A2E);--tx:light-dark(#13233F,#EEF2F8);--soft:light-dark(#F1F4F9,#18284A);--mute:light-dark(#566275,#A9B6CC);--line:light-dark(#DDE3EC,#26385A);--acc:light-dark(#A8540E,#F5821F)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+a{color:inherit}
+.band{padding:clamp(40px,6vw,84px) max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+h1,h2,h3{line-height:1.08;margin:0;font-weight:900;letter-spacing:-.5px}
+h1{font-size:clamp(34px,5.4vw,58px)}
+h2{font-size:clamp(28px,3.6vw,42px);margin-bottom:12px}
+h3{font-size:20px;font-weight:800;letter-spacing:0;line-height:1.25}
+p{margin:0}
+.lead{font-size:clamp(17px,1.6vw,19px);max-width:62ch}
+header{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff;padding:10px max(5vw,16px)}
+header .in{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:900;font-size:19px}
+.brand svg{width:38px;height:38px}
+.brand small{display:block;font-weight:500;font-size:12px;color:#A9B6CC}
+nav{display:flex;gap:18px;margin-left:auto;flex-wrap:wrap}
+nav a{text-decoration:none;color:#C5D0E2;font-weight:500;font-size:15px;padding:10px 0}
+nav a:hover{color:#fff}
+@media(max-width:560px){nav{gap:10px;margin-left:0;width:100%;justify-content:space-between}nav a{font-size:13px;padding:6px 0}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:12px;background:var(--y);color:#13233F;font:700 16px Inter,sans-serif;border:0;text-decoration:none;cursor:pointer;text-align:center;line-height:1.2}
+.btn:hover{background:#FF9A45}
+.btn.ghost{background:transparent;color:#fff;border:2px solid #4A5D80}
+.btn.ghost:hover{border-color:var(--y);background:transparent}
+:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+.hero{background:var(--g);color:var(--pl);padding-top:clamp(32px,5vw,64px)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+.k{color:var(--y);font-weight:700;margin-bottom:14px}
+.hero .lead{color:#C5D0E2;margin:18px 0 26px}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.hero svg{width:100%;height:auto;display:block;border-radius:18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.chips span{border:1px solid #3A4E73;border-radius:999px;padding:6px 14px;font-size:14px;color:#C5D0E2}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:28px}
+.card{background:var(--soft);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.card p{color:var(--mute)}
+.card .btn{margin-top:auto;align-self:flex-start}
+.grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:820px){.grid.three{grid-template-columns:minmax(0,1fr)}}
+.stat .k{margin-bottom:2px}
+.stat .num{font-size:clamp(44px,6vw,64px);font-weight:900;letter-spacing:-1.5px;line-height:1}
+.stat .num small{font-size:18px;font-weight:600;letter-spacing:0;color:#A9B6CC;margin-left:6px}
+.stat.hl{border:2px solid var(--y)}
+.stat.hl .num{color:var(--y)}
+.stat b{font-size:20px}
+.cities{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.cities span{background:var(--soft);border-radius:999px;padding:8px 16px;font-weight:600;font-size:15px}
+.note{margin-top:20px;color:var(--mute);font-size:15px}
+.note a{color:var(--acc);font-weight:600}
+.dark{background:var(--deep);color:var(--pl)}
+.dark .card{background:var(--g)}
+.dark .card p,.dark .lead,.dark li{color:#B8C4D8}
+.dark a{color:var(--y)}
+.steps{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:0}
+.steps li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:16px;padding:18px 0;border-top:1px solid var(--line)}
+.steps b{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--y);color:#13233F;font-weight:800;font-size:18px}
+.steps p{color:var(--mute);margin-top:4px}
+.ck{list-style:none;padding:0;margin:6px 0 0;display:grid;gap:8px}
+.ck li{padding-left:28px;position:relative}
+.ck li::before{content:"✓";position:absolute;left:0;color:var(--y);font-weight:800}
+details{border-top:1px solid var(--line);padding:16px 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:700;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";color:var(--acc);font-size:24px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--mute);margin-top:10px;max-width:70ch}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:28px}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+input,select,textarea{font:16px Inter,sans-serif;min-height:48px;padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--tx)}
+textarea{min-height:96px;resize:vertical}
+.full{grid-column:1/-1}
+.out{grid-column:1/-1;background:var(--soft);border-radius:12px;padding:14px 16px;white-space:pre-wrap;font-size:15px;color:var(--mute)}
+footer{background:var(--deep);color:#B8C4D8;font-size:14px;padding:28px max(5vw,16px)}
+footer .in{display:grid;gap:10px}
+footer b{color:#fff}
+footer a{color:var(--y)}
+</style>
+</head>
+<body>
+<header><div class="in">
+  <a class="brand" href="#top"><svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="20" fill="#13233F"/><polygon points="13.3,25 25.8,25 45.8,50 25.8,75 13.3,75 33.3,50" fill="#fff" fill-opacity=".35"/><polygon points="32.5,25 45,25 65,50 45,75 32.5,75 52.5,50" fill="#fff" fill-opacity=".7"/><polygon points="51.7,25 64.2,25 84.2,50 64.2,75 51.7,75 71.7,50" fill="#F5821F"/></svg><span>SAA Trans<small>часть SAA Group</small></span></a>
+  <nav><a href="#chto">Что везём</a><a href="#kuda">Направления</a><a href="#kak">Как работаем</a><a href="#bezopasno">Безопасность</a><a href="#zayavka">Заявка</a></nav>
+</div></header>
+
+<section class="hero band" id="top"><div class="in">
+  <div>
+    <p class="k">Логистика · по всему Казахстану</p>
+    <h1>Грузоперевозки по&nbsp;всему Казахстану</h1>
+    <p class="lead">Подберём машину под ваш груз: фуру, Газель или место в попутной машине — так дешевле. Заключаем договор на перевозку и остаёмся на связи до разгрузки.</p>
+    <div class="row">
+      <a class="btn wa" data-t="def" href="#zayavka">Написать в WhatsApp</a>
+      <a class="btn ghost" href="#zayavka">Оставить заявку</a>
+    </div>
+    <div class="chips"><span>Фура, Газель, догруз</span><span>Межгород по всему РК</span><span>Работаем по договору</span><span>Попутная машина — дешевле</span></div>
+  </div>
+  <div role="img" aria-label="Фура и Газель едут по трассе, впереди указатель на Алматы, Шымкент и Караганду"><svg viewBox="0 0 1080 560" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1C355F"/><stop offset="1" stop-color="#13233F"/></linearGradient></defs><rect width="1080" height="560" fill="url(#sky)"/><circle cx="350" cy="30" r="1.7" fill="#fff" opacity="0.24"/><circle cx="579" cy="73" r="0.9" fill="#fff" opacity="0.45"/><circle cx="40" cy="87" r="0.9" fill="#fff" opacity="0.25"/><circle cx="458" cy="165" r="1.0" fill="#fff" opacity="0.31"/><circle cx="678" cy="190" r="1.6" fill="#fff" opacity="0.40"/><circle cx="1054" cy="9" r="2.0" fill="#fff" opacity="0.34"/><circle cx="156" cy="24" r="1.2" fill="#fff" opacity="0.61"/><circle cx="195" cy="116" r="1.7" fill="#fff" opacity="0.39"/><circle cx="592" cy="13" r="0.9" fill="#fff" opacity="0.30"/><circle cx="735" cy="86" r="1.2" fill="#fff" opacity="0.49"/><circle cx="489" cy="60" r="1.9" fill="#fff" opacity="0.55"/><circle cx="264" cy="115" r="1.5" fill="#fff" opacity="0.64"/><circle cx="788" cy="58" r="2.2" fill="#fff" opacity="0.26"/><circle cx="452" cy="151" r="1.0" fill="#fff" opacity="0.44"/><circle cx="42" cy="134" r="1.9" fill="#fff" opacity="0.49"/><circle cx="946" cy="63" r="1.8" fill="#fff" opacity="0.50"/><circle cx="626" cy="91" r="2.0" fill="#fff" opacity="0.67"/><circle cx="512" cy="133" r="0.9" fill="#fff" opacity="0.55"/><circle cx="699" cy="199" r="2.0" fill="#fff" opacity="0.34"/><circle cx="417" cy="134" r="0.8" fill="#fff" opacity="0.43"/><circle cx="181" cy="23" r="0.9" fill="#fff" opacity="0.58"/><circle cx="140" cy="50" r="1.3" fill="#fff" opacity="0.64"/><circle cx="87" cy="90" r="1.6" fill="#fff" opacity="0.64"/><circle cx="885" cy="173" r="1.2" fill="#fff" opacity="0.41"/><circle cx="387" cy="177" r="2.1" fill="#fff" opacity="0.28"/><circle cx="190" cy="46" r="1.1" fill="#fff" opacity="0.44"/><circle cx="636" cy="53" r="0.8" fill="#fff" opacity="0.41"/><circle cx="399" cy="113" r="2.1" fill="#fff" opacity="0.55"/><circle cx="557" cy="124" r="1.7" fill="#fff" opacity="0.23"/><circle cx="971" cy="156" r="2.0" fill="#fff" opacity="0.60"/><circle cx="424" cy="80" r="0.9" fill="#fff" opacity="0.52"/><circle cx="67" cy="13" r="1.1" fill="#fff" opacity="0.28"/><circle cx="367" cy="11" r="0.8" fill="#fff" opacity="0.28"/><circle cx="110" cy="73" r="0.8" fill="#fff" opacity="0.64"/><circle cx="663" cy="30" r="1.2" fill="#fff" opacity="0.37"/><circle cx="393" cy="25" r="2.0" fill="#fff" opacity="0.70"/><circle cx="503" cy="97" r="0.9" fill="#fff" opacity="0.25"/><circle cx="370" cy="53" r="2.0" fill="#fff" opacity="0.28"/><circle cx="25" cy="190" r="1.5" fill="#fff" opacity="0.27"/><circle cx="587" cy="5" r="1.5" fill="#fff" opacity="0.69"/><polygon points="430,338 495,188 573,108 651,168 742,48 833,138 924,38 1015,128 1080,88 1080,338" fill="#22385F"/><polygon points="527,145 573,108 619,145 589,136 573,149 555,136" fill="#E8EEF6" opacity=".9"/><polygon points="684,94 742,48 800,94 762,83 742,100 719,83" fill="#E8EEF6" opacity=".9"/><polygon points="864,86 924,38 984,86 945,74 924,92 900,74" fill="#E8EEF6" opacity=".9"/><polygon points="1040,120 1080,88 1120,120 1094,112 1080,124 1064,112" fill="#E8EEF6" opacity=".9"/><polygon points="390,338 547,228 690,268 820,208 963,258 1080,218 1080,338" fill="#1A2D4E"/><rect x="0" y="190" width="90" height="148" fill="#1D3254"/><rect x="14" y="212" width="14" height="18" rx="2" fill="#25406A"/><rect x="40" y="212" width="14" height="18" rx="2" fill="#F2C46B"/><rect x="66" y="212" width="14" height="18" rx="2" fill="#25406A"/><rect x="14" y="244" width="14" height="18" rx="2" fill="#F2C46B"/><rect x="40" y="244" width="14" height="18" rx="2" fill="#25406A"/><rect x="66" y="244" width="14" height="18" rx="2" fill="#25406A"/><rect x="14" y="276" width="14" height="18" rx="2" fill="#F2C46B"/><rect x="40" y="276" width="14" height="18" rx="2" fill="#F2C46B"/><rect x="66" y="276" width="14" height="18" rx="2" fill="#25406A"/><rect x="101" y="87" width="75" height="251" fill="#1D3254"/><rect x="115" y="109" width="14" height="18" rx="2" fill="#25406A"/><rect x="141" y="109" width="14" height="18" rx="2" fill="#25406A"/><rect x="115" y="141" width="14" height="18" rx="2" fill="#F2C46B"/><rect x="141" y="141" width="14" height="18" rx="2" fill="#F2C46B"/><rect x="115" y="173" width="14" height="18" rx="2" fill="#25406A"/><rect x="141" y="173" width="14" height="18" rx="2" fill="#25406A"/><rect x="115" y="205" width="14" height="18" rx="2" fill="#25406A"/><rect x="141" y="205" width="14" height="18" rx="2" fill="#25406A"/><rect x="115" y="237" width="14" height="18" rx="2" fill="#25406A"/><rect x="141" y="237" width="14" height="18" rx="2" fill="#F2C46B"/><rect x="115" y="269" width="14" height="18" rx="2" fill="#25406A"/><rect x="141" y="269" width="14" height="18" rx="2" fill="#F2C46B"/><rect x="115" y="301" width="14" height="18" rx="2" fill="#F2C46B"/><rect x="141" y="301" width="14" height="18" rx="2" fill="#F2C46B"/><rect x="188" y="182" width="105" height="156" fill="#1D3254"/><rect x="202" y="204" width="14" height="18" rx="2" fill="#F2C46B"/><rect x="228" y="204" width="14" height="18" rx="2" fill="#25406A"/><rect x="254" y="204" width="14" height="18" rx="2" fill="#F2C46B"/><rect x="202" y="236" width="14" height="18" rx="2" fill="#F2C46B"/><rect x="228" y="236" width="14" height="18" rx="2" fill="#25406A"/><rect x="254" y="236" width="14" height="18" rx="2" fill="#25406A"/><rect x="202" y="268" width="14" height="18" rx="2" fill="#25406A"/><rect x="228" y="268" width="14" height="18" rx="2" fill="#25406A"/><rect x="254" y="268" width="14" height="18" rx="2" fill="#25406A"/><rect x="202" y="300" width="14" height="18" rx="2" fill="#25406A"/><rect x="228" y="300" width="14" height="18" rx="2" fill="#25406A"/><rect x="254" y="300" width="14" height="18" rx="2" fill="#25406A"/><rect x="306" y="165" width="89" height="173" fill="#1D3254"/><rect x="320" y="187" width="14" height="18" rx="2" fill="#25406A"/><rect x="346" y="187" width="14" height="18" rx="2" fill="#25406A"/><rect x="372" y="187" width="14" height="18" rx="2" fill="#F2C46B"/><rect x="320" y="219" width="14" height="18" rx="2" fill="#25406A"/><rect x="346" y="219" width="14" height="18" rx="2" fill="#25406A"/><rect x="372" y="219" width="14" height="18" rx="2" fill="#25406A"/><rect x="320" y="251" width="14" height="18" rx="2" fill="#25406A"/><rect x="346" y="251" width="14" height="18" rx="2" fill="#F2C46B"/><rect x="372" y="251" width="14" height="18" rx="2" fill="#25406A"/><rect x="320" y="283" width="14" height="18" rx="2" fill="#F2C46B"/><rect x="346" y="283" width="14" height="18" rx="2" fill="#25406A"/><rect x="372" y="283" width="14" height="18" rx="2" fill="#25406A"/><rect x="405" y="103" width="129" height="235" fill="#1D3254"/><rect x="419" y="125" width="14" height="18" rx="2" fill="#25406A"/><rect x="445" y="125" width="14" height="18" rx="2" fill="#25406A"/><rect x="471" y="125" width="14" height="18" rx="2" fill="#F2C46B"/><rect x="497" y="125" width="14" height="18" rx="2" fill="#25406A"/><rect x="419" y="157" width="14" height="18" rx="2" fill="#25406A"/><rect x="445" y="157" width="14" height="18" rx="2" fill="#25406A"/><rect x="471" y="157" width="14" height="18" rx="2" fill="#25406A"/><rect x="497" y="157" width="14" height="18" rx="2" fill="#25406A"/><rect x="419" y="189" width="14" height="18" rx="2" fill="#25406A"/><rect x="445" y="189" width="14" height="18" rx="2" fill="#25406A"/><rect x="471" y="189" width="14" height="18" rx="2" fill="#F2C46B"/><rect x="497" y="189" width="14" height="18" rx="2" fill="#F2C46B"/><rect x="419" y="221" width="14" height="18" rx="2" fill="#F2C46B"/><rect x="445" y="221" width="14" height="18" rx="2" fill="#25406A"/><rect x="471" y="221" width="14" height="18" rx="2" fill="#F2C46B"/><rect x="497" y="221" width="14" height="18" rx="2" fill="#25406A"/><rect x="419" y="253" width="14" height="18" rx="2" fill="#25406A"/><rect x="445" y="253" width="14" height="18" rx="2" fill="#25406A"/><rect x="471" y="253" width="14" height="18" rx="2" fill="#25406A"/><rect x="497" y="253" width="14" height="18" rx="2" fill="#25406A"/><rect x="419" y="285" width="14" height="18" rx="2" fill="#25406A"/><rect x="445" y="285" width="14" height="18" rx="2" fill="#25406A"/><rect x="471" y="285" width="14" height="18" rx="2" fill="#25406A"/><rect x="497" y="285" width="14" height="18" rx="2" fill="#25406A"/><rect x="0" y="330" width="1080" height="230" fill="#0F1C33"/><rect x="0" y="372" width="1080" height="112" fill="#0A1426"/><rect x="0" y="372" width="1080" height="4" fill="#3A4D70"/><rect x="0" y="480" width="1080" height="4" fill="#3A4D70"/><rect x="10" y="426" width="56" height="6" rx="3" fill="#C8D2E3" opacity=".55"/><rect x="120" y="426" width="56" height="6" rx="3" fill="#C8D2E3" opacity=".55"/><rect x="230" y="426" width="56" height="6" rx="3" fill="#C8D2E3" opacity=".55"/><rect x="340" y="426" width="56" height="6" rx="3" fill="#C8D2E3" opacity=".55"/><rect x="450" y="426" width="56" height="6" rx="3" fill="#C8D2E3" opacity=".55"/><rect x="560" y="426" width="56" height="6" rx="3" fill="#C8D2E3" opacity=".55"/><rect x="670" y="426" width="56" height="6" rx="3" fill="#C8D2E3" opacity=".55"/><rect x="780" y="426" width="56" height="6" rx="3" fill="#C8D2E3" opacity=".55"/><rect x="890" y="426" width="56" height="6" rx="3" fill="#C8D2E3" opacity=".55"/><rect x="1000" y="426" width="56" height="6" rx="3" fill="#C8D2E3" opacity=".55"/><g transform="translate(902,152)"><rect x="78" y="100" width="8" height="122" fill="#8C99AD"/><rect x="0" y="0" width="166" height="104" rx="8" fill="#1F5FAE" stroke="#fff" stroke-width="3"/><text x="14" y="31" font-family="-apple-system,Inter,Arial,sans-serif" font-size="20" font-weight="700" fill="#fff">Алматы</text><text x="152" y="31" text-anchor="end" font-family="-apple-system,Inter,Arial,sans-serif" font-size="20" font-weight="700" fill="#fff">→</text><text x="14" y="59" font-family="-apple-system,Inter,Arial,sans-serif" font-size="20" font-weight="700" fill="#fff">Шымкент</text><text x="152" y="59" text-anchor="end" font-family="-apple-system,Inter,Arial,sans-serif" font-size="20" font-weight="700" fill="#fff">→</text><text x="14" y="87" font-family="-apple-system,Inter,Arial,sans-serif" font-size="20" font-weight="700" fill="#fff">Караганда</text><text x="152" y="87" text-anchor="end" font-family="-apple-system,Inter,Arial,sans-serif" font-size="20" font-weight="700" fill="#fff">→</text></g><g transform="translate(46,321.4) scale(0.74)"><ellipse cx="165" cy="192" rx="168" ry="7" fill="#000" opacity=".3"/><rect x="0" y="22" width="222" height="130" rx="6" fill="#CBD4E1"/><g stroke="#B6C1D1" stroke-width="3"><path d="M44 32V142"/><path d="M88 32V142"/><path d="M132 32V142"/><path d="M176 32V142"/></g><rect x="0" y="150" width="226" height="10" fill="#26344D"/><path d="M224 160V66Q224 54 236 54H272Q284 54 290 66L318 114Q322 122 322 130V160Z" fill="#F2F5F9"/><path d="M270 64H278Q285 64 289 72L306 108H270Z" fill="#1D3557"/><rect x="236" y="66" width="28" height="40" rx="4" fill="#1D3557"/><rect x="310" y="132" width="12" height="9" rx="2" fill="#FFE7B0"/><rect x="300" y="148" width="26" height="12" rx="3" fill="#26344D"/><circle cx="56" cy="172" r="20" fill="#0A0E16"/><circle cx="56" cy="172" r="8.4" fill="#8C99AD"/><circle cx="56" cy="172" r="2.8" fill="#0A0E16"/><circle cx="270" cy="172" r="20" fill="#0A0E16"/><circle cx="270" cy="172" r="8.4" fill="#8C99AD"/><circle cx="270" cy="172" r="2.8" fill="#0A0E16"/></g><g transform="translate(345,194.0) scale(0.92)"><defs><linearGradient id="beamT" x1="0" x2="1"><stop offset="0" stop-color="#FFE7B0" stop-opacity=".5"/><stop offset="1" stop-color="#FFE7B0" stop-opacity="0"/></linearGradient></defs><polygon points="628,204 900,150 900,262" fill="url(#beamT)"/><ellipse cx="320" cy="302" rx="322" ry="10" fill="#000" opacity=".35"/><rect x="0" y="40" width="424" height="192" rx="8" fill="#D9E0EA"/><g stroke="#C3CCDA" stroke-width="3"><path d="M42 52V220"/><path d="M84 52V220"/><path d="M126 52V220"/><path d="M168 52V220"/><path d="M210 52V220"/><path d="M252 52V220"/><path d="M294 52V220"/><path d="M336 52V220"/><path d="M378 52V220"/></g><rect x="0" y="40" width="424" height="14" rx="6" fill="#EEF2F7"/><rect x="0" y="230" width="424" height="14" fill="#26344D"/><rect x="404" y="236" width="64" height="10" fill="#26344D"/><circle cx="70" cy="270" r="30" fill="#0A0E16"/><circle cx="70" cy="270" r="12.6" fill="#8C99AD"/><circle cx="70" cy="270" r="4.2" fill="#0A0E16"/><circle cx="140" cy="270" r="30" fill="#0A0E16"/><circle cx="140" cy="270" r="12.6" fill="#8C99AD"/><circle cx="140" cy="270" r="4.2" fill="#0A0E16"/><rect x="448" y="58" width="10" height="44" rx="4" fill="#9AA6B8"/><path d="M440 246V112Q440 94 458 94H560Q580 94 590 114L622 178Q628 190 628 202V246Z" fill="#F2F5F9"/><path d="M552 108H566Q577 108 583 120L605 170H552Z" fill="#1D3557"/><rect x="468" y="110" width="72" height="56" rx="6" fill="#1D3557"/><path d="M556 112L566 112L560 166L552 166Z" fill="#fff" opacity=".14"/><rect x="470" y="86" width="64" height="8" rx="3" fill="#F5A623"/><path d="M546 178V238" stroke="#C9D1DD" stroke-width="3"/><rect x="592" y="120" width="8" height="30" rx="3" fill="#26344D"/><rect x="616" y="198" width="14" height="12" rx="3" fill="#FFE7B0"/><rect x="600" y="228" width="34" height="18" rx="4" fill="#26344D"/><path d="M452 250A36 36 0 0 1 520 250M556 250A36 36 0 0 1 624 250" stroke="#C9D1DD" stroke-width="8" fill="none"/><circle cx="486" cy="270" r="30" fill="#0A0E16"/><circle cx="486" cy="270" r="12.6" fill="#8C99AD"/><circle cx="486" cy="270" r="4.2" fill="#0A0E16"/><circle cx="590" cy="270" r="30" fill="#0A0E16"/><circle cx="590" cy="270" r="12.6" fill="#8C99AD"/><circle cx="590" cy="270" r="4.2" fill="#0A0E16"/></g></svg></div>
+</div></section>
+
+<section class="band" id="chto"><div class="in">
+  <h2>Что можно отправить</h2>
+  <p class="lead">Скажите, что везёте, — подберём машину под груз.</p>
+  <div class="grid">
+    <div class="card"><h3>Переезд</h3><p>Мебель, вещи, бытовая техника — в другой город. Газель или часть фуры.</p><a class="btn wa" data-t="move" href="#zayavka">Перевезти вещи</a></div>
+    <div class="card"><h3>Товар на паллетах</h3><p>Для магазинов, складов и производств. Целая машина или догруз.</p><a class="btn wa" data-t="pallets" href="#zayavka">Отправить товар</a></div>
+    <div class="card"><h3>Оборудование</h3><p>Станки, витрины, офисная техника. Напишите вес и размеры.</p><a class="btn wa" data-t="equip" href="#zayavka">Узнать цену</a></div>
+    <div class="card"><h3>Догруз — часть машины</h3><p>Груза мало на целую машину? Его можно отправить вместе с другим грузом, если в машине по пути есть место.</p><a class="btn wa" data-t="part" href="#zayavka">Спросить про догруз</a></div>
+  </div>
+</div></section>
+
+<section class="band" id="kuda" style="padding-top:0"><div class="in">
+  <h2>Куда возим</h2>
+  <p class="lead">Межгород по всему Казахстану: из Астаны, в Астану и между областями.</p>
+  <div class="cities"><span>Астана</span><span>Алматы</span><span>Шымкент</span><span>Караганда</span><span>Актобе</span><span>Атырау</span><span>Актау</span><span>Павлодар</span><span>Усть-Каменогорск</span><span>Семей</span><span>Костанай</span><span>Кокшетау</span><span>Петропавловск</span><span>Уральск</span><span>Тараз</span><span>Кызылорда</span><span>Туркестан</span><span>Талдыкорган</span><span>Жезказган</span><span>Экибастуз</span></div>
+  <p class="note">Нет вашего города? Напишите — подберём машину.</p>
+</div></section>
+
+<section class="band dark" id="deshevle"><div class="in">
+  <h2>Попутная машина — дешевле</h2>
+  <p class="lead">Пример: из Алматы в Астану грузов много, обратно — мало. Машины, которые едут обратно пустыми или с догрузом, берут груз дешевле. Такие машины мы ищем на любом направлении.</p>
+  <div class="grid three">
+    <div class="card stat"><p class="k">Алматы → Астана</p><p class="num">242<small>заявки</small></p><p><b>620–700 тыс. ₸</b> — фура, по заявкам</p></div>
+    <div class="card stat hl"><p class="k">Астана → Алматы</p><p class="num">7<small>заявок</small></p><p><b>200–350 тыс. ₸</b> — фура, по заявкам</p></div>
+    <div class="card stat"><p class="k">Машины на этом маршруте</p><p class="num">23<small>перевозчика</small></p><p>Почти все идут из Астаны в Алматы <b>пустыми или с догрузом</b></p></div>
+  </div>
+  <p class="note" style="color:#A9B6CC">Источники: биржа грузов <a href="https://della.kz/" target="_blank" rel="noopener">della.kz</a> — заявки на 10.12.2026 (фура от 18 т); <a href="https://perevozka24.kz/poisk-transporta" target="_blank" rel="noopener">perevozka24.kz</a> — объявления перевозчиков на маршруте Алматы — Астана на 19.12.2026. Это ориентир: точную цену называем после заявки.</p>
+</div></section>
+
+<section class="band" id="kak"><div class="in">
+  <h2>Как работаем</h2>
+  <ol class="steps">
+    <li><b>1</b><div><h3>Заявка</h3><p>Напишите, что везёте, вес или объём, откуда, куда и когда.</p></div></li>
+    <li><b>2</b><div><h3>Расчёт</h3><p>Подбираем машину под груз и называем цену. Попутная машина или догруз — дешевле.</p></div></li>
+    <li><b>3</b><div><h3>Договор</h3><p>Заключаем договор на перевозку.</p></div></li>
+    <li><b>4</b><div><h3>Погрузка и доставка</h3><p>До погрузки — данные машины и водителя. Мы на связи до разгрузки.</p></div></li>
+  </ol>
+</div></section>
+
+<section class="band dark" id="bezopasno"><div class="in">
+  <h2>Как отправить груз и не нарваться на мошенников</h2>
+  <p class="lead">МВД предупреждало: на грузовых биржах мошенники представляются клиенту организатором перевозки или водителем, а водителю — заказчиком. После выезда груз перегружают и распоряжаются им как своим.</p>
+  <div class="grid">
+    <div class="card"><h3>Что советует МВД</h3>
+      <ul class="ck"><li>Проверить удостоверение водителя и документы на машину.</li><li>Сверить телефон перевозчика с номером в объявлении.</li><li>Заранее обсудить маршрут и конечный пункт доставки.</li><li>Почитать отзывы о перевозчике и водителе.</li></ul>
+    </div>
+    <div class="card"><h3>Как работаем мы</h3>
+      <ul class="ck"><li>Договор на перевозку — до погрузки.</li><li>Данные машины и водителя — заранее.</li><li>Перевозчика проверяем: документы, машина, отзывы.</li><li>Груз без документов не берём.</li></ul>
+    </div>
+  </div>
+  <p class="note" style="color:#A9B6CC">Источник: МВД РК, 23.06.2026 — <a href="https://www.zakon.kz/obshestvo/6522275-moshenniki-osvoili-logisticheskie-platformy-pri-perevozke-kazakhstantsami-mashin-i-gruzov.html" target="_blank" rel="noopener">сообщение на zakon.kz</a>. Если что-то не сходится в документах — откажитесь от перевозки и звоните 102.</p>
+</div></section>
+
+<section class="band" id="faq"><div class="in" style="max-width:900px;margin:0 auto 0 0">
+  <h2>Вопросы и ответы</h2>
+  <details><summary>Кто везёт груз?</summary><p>Мы логистическая компания: подбираем машину под ваш груз и заключаем с вами договор на перевозку. Везут перевозчики, которых мы проверяем: документы, машина, отзывы.</p></details>
+  <details><summary>Сколько стоит?</summary><p>Зависит от маршрута, веса, объёма и даты. Напишите заявку — посчитаем. Попутная машина или догруз обычно дешевле.</p></details>
+  <details><summary>Можно отправить часть груза?</summary><p>Да, догрузом: если в машине по пути есть место.</p></details>
+  <details><summary>Когда погрузка и сколько ехать?</summary><p>Дату погрузки и срок доставки согласуем при расчёте и пропишем в договоре.</p></details>
+  <details><summary>Возите по всему Казахстану?</summary><p>Да, межгород между городами Казахстана. Нет вашего города в списке — напишите.</p></details>
+  <details><summary>Как оплатить?</summary><p>По договору. Детали обсудим при расчёте.</p></details>
+  <details><summary>Возите посылки без документов?</summary><p>Нет. Груз — только с документами.</p></details>
+</div></section>
+
+<section class="band dark" id="zayavka"><div class="in">
+  <h2>Заявка</h2>
+  <p class="lead">Заполните — сообщение откроется в WhatsApp уже готовым.</p>
+  <form id="f">
+    <label>Откуда<input id="from" autocomplete="off" placeholder="Например, Астана"></label>
+    <label>Куда<input id="to" autocomplete="off" placeholder="Например, Шымкент"></label>
+    <label>Что везём<select id="what"><option>Переезд: мебель и вещи</option><option>Товар на паллетах</option><option>Оборудование</option><option>Другое</option></select></label>
+    <label>Вес или объём<input id="size" autocomplete="off" placeholder="Например, 2 т или 10 м³"></label>
+    <label>Машина<select id="kind"><option>Не знаю, подскажите</option><option>Фура</option><option>Газель</option><option>Догруз (часть машины)</option></select></label>
+    <label>Когда<input id="when" autocomplete="off" placeholder="Например, 10 января"></label>
+    <label>Ваше имя<input id="who" autocomplete="name"></label>
+    <label class="full">Комментарий<textarea id="note" placeholder="Этаж, грузчики, что ещё важно…"></textarea></label>
+    <div class="row full"><button class="btn" type="submit">Отправить в WhatsApp</button></div>
+    <div class="out" id="out" aria-live="polite"></div>
+  </form>
+</div></section>
+
+<footer><div class="in">
+  <span><b>SAA Trans</b> — логистическая компания, часть SAA Group. Грузоперевозки по всему Казахстану.</span>
+  <span><a href="https://www.instagram.com/saa_trans/">Instagram</a> · <a href="https://www.threads.com/@saa_trans">Threads</a> · WhatsApp <a href="https://wa.me/77066693227">+7 706 669 32 27</a></span>
+  <span>Другие направления SAA Group: <a href="https://sagyndykovarskzzz-byte.github.io/stroytechrent/">StroyTech Rent — спецтехника</a> · <a href="https://sagyndykovarskzzz-byte.github.io/cksaa/">CK SAA — ремонт квартир</a> · <a href="https://sagyndykovarskzzz-byte.github.io/toomarket/">TOO Market</a> · <a href="https://sagyndykovarskzzz-byte.github.io/visatourgroup/">Visa Tour Group</a></span>
+</div></footer>
+
+<script>
+{
+  // WhatsApp №2 «SAA · Стройка и грузы»: общий с цементом, StroyTech и CK SAA.
+  const WA = "77066693227";
+  const T = {
+    def: "Здравствуйте! Нужна перевозка груза (SAA Trans).",
+    move: "Здравствуйте! Переезд в другой город (SAA Trans). Откуда, куда и что везём: ",
+    pallets: "Здравствуйте! Нужно отправить товар (SAA Trans). Откуда, куда, сколько паллет и вес: ",
+    equip: "Здравствуйте! Нужно отправить оборудование (SAA Trans). Откуда, куда, что и сколько весит: ",
+    part: "Здравствуйте! Хочу отправить груз догрузом (SAA Trans). Откуда, куда, что и сколько весит: "
+  };
+  const url = t => "https://wa.me/" + WA + "?text=" + encodeURIComponent(t);
+  document.querySelectorAll("a.wa").forEach(a => { a.href = url(T[a.dataset.t] || T.def); a.target = "_blank"; a.rel = "noopener"; });
+  const v = id => document.getElementById(id).value.trim();
+  document.getElementById("f").addEventListener("submit", e => {
+    e.preventDefault();
+    const L = ["Здравствуйте! Заявка на перевозку (SAA Trans).", "Что везём: " + v("what"), "Машина: " + v("kind")];
+    if (v("from")) L.push("Откуда: " + v("from"));
+    if (v("to")) L.push("Куда: " + v("to"));
+    if (v("size")) L.push("Вес или объём: " + v("size"));
+    if (v("when")) L.push("Когда: " + v("when"));
+    if (v("note")) L.push("Комментарий: " + v("note"));
+    if (v("who")) L.push("Имя: " + v("who"));
+    const text = L.join("\n");
+    document.getElementById("out").textContent = "Сообщение для WhatsApp:\n" + text;
+    window.open(url(text), "_blank", "noopener");
+  });
+}
+</script>
+</body>
+</html>
