@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Арестовали счёт? Поможем разобраться — Smart Balance</title>
+<meta name="description" content="Арестовали банковский счёт? Найдём, кто и по какому делу наложил арест, поможем снять лишние аресты и освободить счёт для зарплаты или пособий. Заявка в WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Smart Balance — помощь при аресте счетов">
+<meta property="og:description" content="Найдём, кто наложил арест, поможем снять лишние аресты и освободить счёт для зарплаты. Заявка в WhatsApp.">
+<meta property="og:image" content="https://sagyndykovarskzzz-byte.github.io/smartbalance/og.png?v=1">
+<meta property="og:url" content="https://sagyndykovarskzzz-byte.github.io/smartbalance/">
+<link rel="canonical" href="https://sagyndykovarskzzz-byte.github.io/smartbalance/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--m:#3FD69A;--ink:#0F2B2A;--g:#123734;--deep:#0B2422;--pl:#EAF5F1;
+--bg:light-dark(#FFFFFF,#0C2220);--tx:light-dark(#0F2B2A,#EAF5F1);--soft:light-dark(#EFF6F3,#143331);--mute:light-dark(#4E6460,#A3BDB6);--line:light-dark(#D7E5E0,#24433F);--acc:light-dark(#13805A,#3FD69A)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+a{color:inherit}
+.band{padding:clamp(40px,6vw,84px) max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+h1,h2,h3{line-height:1.08;margin:0;font-weight:900;letter-spacing:-.5px}
+h1{font-size:clamp(34px,5.4vw,58px)}
+h2{font-size:clamp(28px,3.6vw,42px);margin-bottom:12px}
+h3{font-size:20px;font-weight:800;letter-spacing:0;line-height:1.25}
+p{margin:0}
+.lead{font-size:clamp(17px,1.6vw,19px);max-width:62ch}
+header{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff;padding:10px max(5vw,16px)}
+header .in{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:900;font-size:19px}
+.brand svg{width:38px;height:38px}
+.brand small{display:block;font-weight:500;font-size:12px;color:#A3BDB6}
+nav{display:flex;gap:18px;margin-left:auto;flex-wrap:wrap}
+nav a{text-decoration:none;color:#C7DDD6;font-weight:500;font-size:15px;padding:10px 0}
+nav a:hover{color:#fff}
+@media(max-width:560px){nav{gap:10px;margin-left:0;width:100%;justify-content:space-between}nav a{font-size:13px;padding:6px 0}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:12px;background:var(--m);color:#0F2B2A;font:700 16px Inter,sans-serif;border:0;text-decoration:none;cursor:pointer;text-align:center;line-height:1.2}
+.btn:hover{background:#5BE3AC}
+.btn.ghost{background:transparent;color:#fff;border:2px solid #3B6460}
+.btn.ghost:hover{border-color:var(--m);background:transparent}
+:focus-visible{outline:3px solid var(--m);outline-offset:2px}
+.hero{background:var(--g);color:var(--pl);padding-top:clamp(32px,5vw,64px)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.k{color:var(--m);font-weight:700;margin-bottom:14px}
+.hero .lead{color:#C7DDD6;margin:18px 0 26px}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.hero svg{width:100%;height:auto;display:block;border-radius:18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.chips span{border:1px solid #2E5550;border-radius:999px;padding:6px 14px;font-size:14px;color:#C7DDD6}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:28px}
+.card{background:var(--soft);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.card p{color:var(--mute)}
+.card .btn{margin-top:auto;align-self:flex-start}
+.grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:820px){.grid.three{grid-template-columns:minmax(0,1fr)}}
+.stat .k{margin-bottom:2px}
+.stat .num{font-size:clamp(40px,5.4vw,58px);font-weight:900;letter-spacing:-1.5px;line-height:1}
+.stat .num small{font-size:18px;font-weight:600;letter-spacing:0;color:#A3BDB6;margin-left:6px}
+.stat.hl{border:2px solid var(--m)}
+.stat.hl .num{color:var(--m)}
+.note{margin-top:20px;color:var(--mute);font-size:15px}
+.note a{color:var(--acc);font-weight:600}
+.dark{background:var(--deep);color:var(--pl)}
+.dark .card{background:var(--g)}
+.dark .card p,.dark .lead,.dark li{color:#B9D0C9}
+.dark a{color:var(--m)}
+.steps{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:0}
+.steps li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:16px;padding:18px 0;border-top:1px solid var(--line)}
+.steps b{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--m);color:#0F2B2A;font-weight:800;font-size:18px}
+.steps p{color:var(--mute);margin-top:4px}
+.ck{list-style:none;padding:0;margin:6px 0 0;display:grid;gap:8px}
+.ck li{padding-left:28px;position:relative}
+.ck li::before{content:"✓";position:absolute;left:0;color:var(--m);font-weight:800}
+.soon{background:var(--soft);border-radius:16px;padding:22px;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between}
+.soon p{color:var(--mute);max-width:70ch}
+details{border-top:1px solid var(--line);padding:16px 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:700;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";color:var(--acc);font-size:24px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--mute);margin-top:10px;max-width:70ch}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:28px}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+input,select,textarea{font:16px Inter,sans-serif;min-height:48px;padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--tx)}
+textarea{min-height:96px;resize:vertical}
+.full{grid-column:1/-1}
+.out{grid-column:1/-1;background:var(--soft);border-radius:12px;padding:14px 16px;white-space:pre-wrap;font-size:15px;color:var(--mute)}
+.out:empty{display:none}
+.safe{grid-column:1/-1;font-size:14px;color:#B9D0C9}
+footer{background:var(--deep);color:#B9D0C9;font-size:14px;padding:28px max(5vw,16px)}
+footer .in{display:grid;gap:10px}
+footer b{color:#fff}
+footer a{color:var(--m)}
+</style>
+</head>
+<body>
+<header><div class="in">
+  <a class="brand" href="#top"><svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="18" fill="#3FD69A"/><rect x="20" y="31" width="44" height="14" rx="7" fill="#0F2B2A"/><rect x="36" y="55" width="44" height="14" rx="7" fill="#0F2B2A"/></svg><span>Smart Balance<small>часть SAA Group</small></span></a>
+  <nav><a href="#chto">Что делаем</a><a href="#nelzya">Что нельзя арестовать</a><a href="#kak">Как работаем</a><a href="#faq">Вопросы</a><a href="#zayavka">Заявка</a></nav>
+</div></header>
+
+<section class="hero band" id="top"><div class="in">
+  <div>
+    <p class="k">Аресты счетов · Казахстан</p>
+    <h1>Арестовали счёт? Поможем разобраться</h1>
+    <p class="lead">Найдём, кто и по какому делу наложил арест, и скажем, что можно сделать: снять лишние аресты по закрытым делам, освободить счёт для зарплаты или пособий. Сложные случаи — вместе с юристом.</p>
+    <div class="row">
+      <a class="btn wa" data-t="def" href="#zayavka">Написать в WhatsApp</a>
+      <a class="btn ghost" href="#zayavka">Оставить заявку</a>
+    </div>
+    <div class="chips"><span>Кто наложил арест</span><span>Лишние аресты по закрытым делам</span><span>Счёт для зарплаты и пособий</span><span>Сложное — с юристом</span></div>
+  </div>
+  <div role="img" aria-label="Банковская карта с открытым замком и отметкой «Арест снят»"><svg viewBox="0 0 640 440" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs><linearGradient id="sbBg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1A524C"/><stop offset="1" stop-color="#0E2E2C"/></linearGradient>
+<linearGradient id="sbCard" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2A6E65"/><stop offset="1" stop-color="#174A46"/></linearGradient></defs>
+<rect width="640" height="440" rx="28" fill="url(#sbBg)"/>
+<g fill="#3FD69A" opacity=".22"><circle cx="560" cy="64" r="6"/><circle cx="596" cy="112" r="3"/><circle cx="40" cy="250" r="4"/><circle cx="604" cy="400" r="5"/><circle cx="350" cy="410" r="3"/></g>
+<rect x="96" y="118" width="380" height="230" rx="24" fill="url(#sbCard)" stroke="#3FD69A" stroke-opacity=".35" stroke-width="2"/>
+<rect x="128" y="160" width="58" height="44" rx="9" fill="#D8F2E7" opacity=".92"/>
+<path d="M128 182h58M157 160v44" stroke="#174A46" stroke-width="2" opacity=".5"/>
+<g transform="translate(322 158)"><rect width="44" height="13" rx="6.5" fill="#3FD69A"/><rect x="14" y="20" width="44" height="13" rx="6.5" fill="#3FD69A" opacity=".6"/></g>
+<text x="128" y="268" font-family="Inter,-apple-system,Arial,sans-serif" font-size="24" letter-spacing="3" fill="#EAF5F1" opacity=".9">•••• •••• •••• 4821</text>
+<text x="128" y="312" font-family="Inter,-apple-system,Arial,sans-serif" font-size="17" fill="#A3BDB6">Счёт для зарплаты</text>
+<path d="M448 214 V168 a46 46 0 0 1 92 0 V182" fill="none" stroke="#3FD69A" stroke-width="18" stroke-linecap="round" transform="rotate(-16 448 214)"/>
+<rect x="424" y="206" width="160" height="136" rx="26" fill="#3FD69A"/>
+<circle cx="504" cy="262" r="15" fill="#0F2B2A"/><rect x="497" y="268" width="14" height="34" rx="7" fill="#0F2B2A"/>
+<rect x="80" y="54" width="232" height="50" rx="25" fill="#3FD69A"/>
+<text x="196" y="87" text-anchor="middle" font-family="Inter,-apple-system,Arial,sans-serif" font-weight="800" font-size="21" fill="#0F2B2A">Арест снят ✓</text>
+<rect x="56" y="352" width="236" height="66" rx="14" fill="#EAF5F1"/>
+<text x="76" y="380" font-family="Inter,-apple-system,Arial,sans-serif" font-weight="800" font-size="17" fill="#0F2B2A">Исполнительное дело</text>
+<text x="76" y="404" font-family="Inter,-apple-system,Arial,sans-serif" font-size="15" fill="#4E6460">Статус: окончено</text>
+</svg></div>
+</div></section>
+
+<section class="band" id="chto"><div class="in">
+  <h2>Что делаем</h2>
+  <p class="lead">Сначала разбираемся, что именно случилось. Потом — что можно сделать по закону.</p>
+  <div class="grid">
+    <div class="card"><h3>Найдём, кто и за что</h3><p>По ИИН смотрим исполнительные дела: кто исполнитель, какая сумма, закрыто ли дело. Бывает, что арестов больше, чем настоящих долгов.</p><a class="btn wa" data-t="who" href="#zayavka">Проверить мои аресты</a></div>
+    <div class="card"><h3>Поможем снять лишние аресты</h3><p>Долг оплачен или дело возвращено, а арест на счёте остался? Готовим заявление исполнителю на снятие.</p><a class="btn wa" data-t="extra" href="#zayavka">Снять лишний арест</a></div>
+    <div class="card"><h3>Поможем освободить счёт</h3><p>Просим исполнителя освободить один счёт — для зарплаты или пособий — и предлагаем понятный график платежей.</p><a class="btn wa" data-t="free" href="#zayavka">Освободить счёт</a></div>
+  </div>
+</div></section>
+
+<section class="band dark" id="nelzya"><div class="in">
+  <h2>Какие деньги нельзя арестовать</h2>
+  <p class="lead">Закон защищает часть выплат. Если их всё равно забрали — это повод разбираться.</p>
+  <div class="grid three">
+    <div class="card"><h3>По закону не трогают</h3>
+      <ul class="ck"><li>Пособия на детей и при рождении ребёнка</li><li>Выплаты по беременности, родам и уходу за ребёнком до 1,5 лет</li><li>Алименты на детей</li><li>Адресную социальную помощь (АСП)</li><li>Пособия многодетным семьям</li><li>Жилищные выплаты</li><li>Возмещение вреда здоровью и по потере кормильца</li></ul>
+    </div>
+    <div class="card stat hl"><p class="k">Зарплата и пенсия</p><p class="num">55 173 ₸</p><p>Столько должно остаться в месяц после удержаний — прожиточный минимум 2027 года. Исключение — алименты и возмещение вреда здоровью.</p></div>
+    <div class="card stat"><p class="k">Сколько можно заблокировать</p><p class="num">≤ долг</p><p>Блокировать можно не больше суммы долга — так сказал министр юстиции 24 декабря 2026 года.</p></div>
+  </div>
+  <p class="note" style="color:#A3BDB6">Источники: Закон РК «Об исполнительном производстве и статусе судебных исполнителей», ст. 98 (в списке — не все выплаты); юрист Азамат Беккулов в <a href="https://informburo.kz/stati/arest-bankovskogo-sceta-v-kazaxstane-kakie-vyplaty-zashhishheny-i-kak-podat-obrashhenie" target="_blank" rel="noopener">informburo.kz</a>; прожиточный минимум 2027 года — закон о бюджете на 2027–2029 годы, <a href="https://bizmedia.kz/2026-12-18-chto-izmenitsya-v-kazahstane-s-1-yanvarya-2027-goda-pensii-posobiya-nalogi-i-zarplaty/" target="_blank" rel="noopener">bizmedia.kz</a>; брифинг министра юстиции 24.12.2026 — <a href="https://www.zakon.kz/obshestvo/6543222-mogut-li-chsi-blokirovat-vse-dengi-na-bankovskom-schete.html" target="_blank" rel="noopener">zakon.kz</a>.</p>
+</div></section>
+
+<section class="band" id="kak"><div class="in">
+  <h2>Как работаем</h2>
+  <ol class="steps">
+    <li><b>1</b><div><h3>Заявка</h3><p>Напишите в WhatsApp: что случилось, в каком банке счёт, знаете ли номер дела или имя исполнителя.</p></div></li>
+    <li><b>2</b><div><h3>Проверка</h3><p>Смотрим дела в базе исполнительных производств: кто исполнитель, сумма, закрыто ли дело.</p></div></li>
+    <li><b>3</b><div><h3>Что можно сделать</h3><p>Говорим, какие аресты можно снять и как освободить счёт. Цену называем до начала работы.</p></div></li>
+    <li><b>4</b><div><h3>Обращения</h3><p>Готовим заявления исполнителю и следим за ответом. Где нужен суд — подключаем юриста.</p></div></li>
+  </ol>
+</div></section>
+
+<section class="band" id="faq" style="padding-top:0"><div class="in" style="max-width:900px;margin:0 auto 0 0">
+  <h2>Вопросы и ответы</h2>
+  <details><summary>Вы снимете арест?</summary><p>Решение принимает судебный исполнитель, поэтому результат заранее не обещаем. Если дело закрыто или долг оплачен, готовим заявление на снятие ареста. Если долг есть — помогаем договориться об освобождении одного счёта и графике платежей.</p></details>
+  <details><summary>Как узнать, кто арестовал счёт?</summary><p>В приложении банка обычно видно, кто наложил арест. Все дела по ИИН есть в базе исполнительных производств Минюста (АИС ОИП). Не получается — напишите, проверим вместе.</p></details>
+  <details><summary>С зарплаты списали почти всё. Так можно?</summary><p>После удержаний с зарплаты и пенсии должно остаться не меньше прожиточного минимума — 55 173 ₸ в 2027 году. Исключение — алименты и возмещение вреда здоровью. Если списали больше — напишите, разберёмся.</p></details>
+  <details><summary>Можно открыть новый счёт, до которого исполнитель не дотянется?</summary><p>Прятать деньги от исполнителя мы не помогаем. Помогаем законно: снять лишние аресты и освободить счёт для зарплаты или пособий.</p></details>
+  <details><summary>Сколько стоит?</summary><p>Зависит от того, сколько дел и что нужно сделать. Цену называем после проверки, до начала работы.</p></details>
+  <details><summary>Вы юристы?</summary><p>Мы помогаем разобраться и подготовить обращения к исполнителю. Где нужен суд — подключаем юриста по исполнительному производству.</p></details>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="in">
+  <div class="soon"><div><h3>Следующий шаг — бухгалтерия для ТОО и ИП</h3><p>Ведение, отчёты, открыть или закрыть ТОО. Напишите, если нужно, — сообщим, когда запустим.</p></div><a class="btn wa" data-t="buh" href="#zayavka">Сообщите мне</a></div>
+</div></section>
+
+<section class="band dark" id="zayavka"><div class="in">
+  <h2>Заявка</h2>
+  <p class="lead">Заполните — сообщение откроется в WhatsApp уже готовым.</p>
+  <form id="f">
+    <label>Что случилось<select id="what"><option>Арестовали счёт</option><option>Арестовали несколько счетов</option><option>Списали деньги со счёта</option><option>Нужно освободить счёт для зарплаты</option><option>Другое</option></select></label>
+    <label>Банк<input id="bank" autocomplete="off" placeholder="Например, Kaspi"></label>
+    <label>Кто наложил арест<select id="know"><option>Не знаю</option><option>Знаю имя исполнителя</option><option>Знаю номер дела</option></select></label>
+    <label>Город<input id="city" autocomplete="address-level2" placeholder="Например, Астана"></label>
+    <label>Ваше имя<input id="who" autocomplete="name"></label>
+    <label class="full">Комментарий<textarea id="note" placeholder="Когда наложили арест, сколько дел, что уже пробовали…"></textarea></label>
+    <div class="row full"><button class="btn" type="submit">Отправить в WhatsApp</button></div>
+    <p class="safe">Мы никогда не просим коды из SMS, пароли и данные карт.</p>
+    <div class="out" id="out" aria-live="polite"></div>
+  </form>
+</div></section>
+
+<footer><div class="in">
+  <span><b>Smart Balance</b> — часть SAA Group. Помогаем разобраться с арестами счетов.</span>
+  <span><a href="https://www.instagram.com/smart_balance.kz/">Instagram</a> · <a href="https://www.threads.com/@smart_balance.kz">Threads</a> · WhatsApp <a href="https://wa.me/77064443789">+7 706 444 37 89</a></span>
+  <span>Другие направления SAA Group: <a href="https://sagyndykovarskzzz-byte.github.io/toomarket/">TOO Market</a> · <a href="https://sagyndykovarskzzz-byte.github.io/visatourgroup/">Visa Tour Group</a> · <a href="https://sagyndykovarskzzz-byte.github.io/cksaa/">CK SAA — ремонт квартир</a> · <a href="https://sagyndykovarskzzz-byte.github.io/stroytechrent/">StroyTech Rent — спецтехника</a> · <a href="https://sagyndykovarskzzz-byte.github.io/saatrans/">SAA Trans — грузоперевозки</a></span>
+</div></footer>
+
+<script>
+{
+  // WhatsApp №1 «TOO Market · SAA Group»: общий с TOO Market (правило 08 «Монтажа»).
+  const WA = "77064443789";
+  const T = {
+    def: "Здравствуйте! Арестовали счёт, нужна помощь (Smart Balance).",
+    who: "Здравствуйте! Хочу узнать, кто и за что арестовал мой счёт (Smart Balance). Банк: ",
+    extra: "Здравствуйте! Дело закрыто или долг оплачен, а арест остался (Smart Balance). Банк: ",
+    free: "Здравствуйте! Нужно освободить счёт для зарплаты или пособий (Smart Balance). Банк: ",
+    buh: "Здравствуйте! Интересует бухгалтерия для ТОО или ИП (Smart Balance). Сообщите, когда запустите."
+  };
+  const url = t => "https://wa.me/" + WA + "?text=" + encodeURIComponent(t);
+  document.querySelectorAll("a.wa").forEach(a => { a.href = url(T[a.dataset.t] || T.def); a.target = "_blank"; a.rel = "noopener"; });
+  const v = id => document.getElementById(id).value.trim();
+  document.getElementById("f").addEventListener("submit", e => {
+    e.preventDefault();
+    const L = ["Здравствуйте! Заявка (Smart Balance).", "Что случилось: " + v("what"), "Кто наложил арест: " + v("know")];
+    if (v("bank")) L.push("Банк: " + v("bank"));
+    if (v("city")) L.push("Город: " + v("city"));
+    if (v("note")) L.push("Комментарий: " + v("note"));
+    if (v("who")) L.push("Имя: " + v("who"));
+    const text = L.join("\n");
+    document.getElementById("out").textContent = "Сообщение для WhatsApp:\n" + text;
+    window.open(url(text), "_blank", "noopener");
+  });
+}
+</script>
+</body>
+</html>
